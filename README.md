@@ -84,6 +84,7 @@ endmodule
 
 
 <img width="645" height="87" alt="TT3" src="https://github.com/user-attachments/assets/37e33bb3-d647-45d5-b610-c255d7e41b8b" />
+<img width="1600" height="855" alt="WhatsApp Image 2026-12-04 at 10 55 56 PM" src="https://github.com/user-attachments/assets/b414dd02-37d2-43a9-a18d-0661c5f2edab" />
 
 ### Simulation Procedure
 
